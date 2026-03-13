@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+}
+
+.Conteiner{
+    width: 1000px;
+    background-color: rgb(249, 245, 236);
+    text-align: center;
+    margin: 50px auto;
+    padding: 40px;
+}
+
+.box{
+    background-color: white;
+    padding: 10px;
+    border: 1px solid black;
+}
+img{
+    border-radius: 2%;
+    width: 900px;
+    height: 400px;
+    align-items: center;
+}
+
+.Titulo1{
+    text-align: start;
+    color: black;
+    font-family:"Arial";
+    font-size: 50px;
+}
+
+.introduccion{
+    text-align: start;
+    height: auto;
+    font-size: 20px;
+    font-family: "Arial";
+}
+
+.prew{
+    color: rgb(137, 51, 51);
+    text-align: start;
+    font-size: 25px;
+    padding: 5px;
+}
+
+.preparacion{
+    background-color: rgba(255, 0, 0, 0.05);
+    padding: 35px;
+    text-align: start;
+    font-size: 20px;
+    font-family: "Arial";
+}
+
+.inicio{
+    padding: 10px;
+}
+
+.Titulo{
+    color: rgb(121, 98, 28);
+    text-align: start;
+    font-size: 30px;
+    font-family: "Arial";
+}
+
+.pasos{
+    text-align: start;
+    padding: 5px;
+    font-family:"Arial";
+}
+
+.instruciones{
+    text-align: start;
+    padding: 5px;
+    font-family: "Arial";
+}
+
+.coco{
+    text-align: start;
+    font-size: 20px;
+}
+.tipo{
+    color: rgb(121, 98, 28);
+    text-align: end;
+}
+
+.final{
+    text-align: start;
+}
+
